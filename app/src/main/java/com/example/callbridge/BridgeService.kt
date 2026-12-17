@@ -42,6 +42,7 @@ class BridgeService : Service() {
         // Open the Bluetooth call (SCO) link to the stereo.
         am.mode = AudioManager.MODE_IN_COMMUNICATION
         am.setCommunicationDevice(sco)
+        return START_NOT_STICKY
 
         val cfg = AudioPlaybackCaptureConfiguration.Builder(projection!!)
             .addMatchingUsage(AudioAttributes.USAGE_MEDIA)
